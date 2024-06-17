@@ -1,0 +1,5 @@
+nome = input("digite seu nome:")
+novo_nome = (reversed(nome))
+unir = ''.join(novo_nome)
+alto = unir.upper()
+print(alto)
